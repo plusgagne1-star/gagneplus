@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GagnePlus</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7f5;color:#17251d}
+header{background:#087b43;color:white;padding:25px 20px;border-radius:0 0 22px 22px}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0;color:#d8f5e4}
+main{padding:20px;max-width:600px;margin:auto}
+.balance{background:white;padding:22px;border-radius:16px;margin-top:18px;box-shadow:0 3px 12px #0000000c}
+.balance small{color:#777}
+.balance h2{color:#087b43;font-size:32px;margin:10px 0}
+h3{margin-top:27px}
+.mission{background:white;padding:17px;border-radius:14px;margin:13px 0;box-shadow:0 2px 8px #0000000c}
+.mission h4{margin:0 0 8px;font-size:17px}
+.mission p{color:#777;font-size:14px}
+.reward{color:#087b43;font-weight:bold}
+button{background:#087b43;color:white;border:0;padding:12px 18px;border-radius:9px;font-weight:bold;cursor:pointer}
+nav{display:flex;justify-content:space-around;background:white;padding:17px 5px;position:sticky;bottom:0;margin-top:25px}
+nav a{color:#087b43;text-decoration:none;font-weight:bold}
+footer{text-align:center;color:#888;font-size:12px;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌟 GagnePlus</h1>
+<p>Chaque mission est une nouvelle opportunité !</p>
+</header>
+
+<main>
+<div class="balance">
+<small>Mon solde de démonstration</small>
+<h2>0 FCFA</h2>
+<p>Bienvenue sur GagnePlus !</p>
+</div>
+
+<h3>🎯 Missions disponibles</h3>
+
+<div class="mission">
+<h4>📱 Découvrir GagnePlus</h4>
+<p>Découvre notre plateforme et ses fonctionnalités.</p>
+<div class="reward">Récompense : 100 FCFA</div>
+<br>
+<button onclick="complete(this)">Commencer</button>
+</div>
+
+<div class="mission">
+<h4>🌍 Partager la plateforme</h4>
+<p>Fais découvrir GagnePlus à tes amis.</p>
+<div class="reward">Récompense : 200 FCFA</div>
+<br>
+<button onclick="complete(this)">Commencer</button>
+</div>
+
+<div class="mission">
+<h4>⭐ Découvrir nos partenaires</h4>
+<p>Explore les opportunités proposées.</p>
+<div class="reward">Récompense : 150 FCFA</div>
+<br>
+<button onclick="complete(this)">Commencer</button>
+</div>
+
+<h3>💰 Comment ça marche ?</h3>
+<div class="mission">
+<p>1. Inscris-toi sur GagnePlus.</p>
+<p>2. Réalise les missions disponibles.</p>
+<p>3. Cumule des récompenses validées.</p>
+<p>4. Demande ton retrait lorsque le service sera opérationnel.</p>
+</div>
+</main>
+
+<nav>
+<a href="#">Accueil</a>
+<a href="#missions">Missions</a>
+<a href="#compte">Mon compte</a>
+</nav>
+
+<footer>© 2026 GagnePlus - Tous droits réservés</footer>
+
+<script>
+function complete(button){
+alert("Cette mission est une démonstration. Les récompenses ne sont pas encore activées.");
+}
+</script>
+
+</body>
+</html>
